@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Quantity Analytics."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "908079e7-ff0b-9343-4041-629cf31829ae"
+  }
+}
